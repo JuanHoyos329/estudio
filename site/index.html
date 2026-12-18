@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudio · Python, Datos e IA</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="vendor/codemirror/codemirror.css">
+<link rel="stylesheet" href="vendor/codemirror/theme/material-darker.css">
+<link rel="stylesheet" href="vendor/github-dark.min.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="#/">📘 Estudio</a>
+  <nav class="rutas" id="selector-ruta"></nav>
+  <div class="acciones">
+    <a href="#/plan" class="btn-link">Plan</a>
+    <a href="#/repos" class="btn-link">Mis repos</a>
+    <button id="btn-exportar" class="btn-link" title="Descargar tu progreso y tu código">Exportar</button>
+    <label class="btn-link" title="Restaurar progreso desde un archivo">Importar<input type="file" id="inp-importar" accept=".json" hidden></label>
+  </div>
+</header>
+<div class="layout">
+  <aside id="lateral" class="lateral"></aside>
+  <main id="principal" class="principal"></main>
+</div>
+<div id="estado-python" class="estado-python">Python: sin cargar</div>
+
+<script src="vendor/marked.umd.js"></script>
+<script src="vendor/highlight.min.js"></script>
+<script src="vendor/codemirror/codemirror.js"></script>
+<script src="vendor/codemirror/mode/python.js"></script>
+<script src="vendor/codemirror/mode/sql.js"></script>
+<script src="vendor/codemirror/mode/clike.js"></script>
+<script src="vendor/codemirror/addon/matchbrackets.js"></script>
+<script src="vendor/codemirror/addon/closebrackets.js"></script>
+<script src="vendor/codemirror/addon/comment.js"></script>
+<script src="content/_base.js"></script>
+<script src="content/curso.js"></script>
+<script src="content/ref_lineas.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

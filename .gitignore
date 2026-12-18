@@ -1,0 +1,9 @@
+java/target/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+# Nunca subir soluciones de referencia
+soluciones/
